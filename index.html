@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLACKTOGEL - Situs Gacor 2026</title>
+  <meta name="description" content="BLACKTOGEL situs gacor 2026 dengan tampilan modern, akses login cepat, daftar mudah, bukti pembayaran, RTP gacor, dan link alternatif terbaru." />
+  <meta name="robots" content="index, follow" />
+
+  <style>
+    :root {
+      --logo: url("background.png");
+      --poster: url("poster-blacktogel.png");
+      --cyan: #00d9ff;
+      --cyan-2: #7cf4ff;
+      --blue: #006eff;
+      --dark: #020712;
+      --panel: rgba(4, 12, 25, .78);
+      --line: rgba(124, 244, 255, .42);
+      --white: #ffffff;
+      --muted: #cfefff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 78% 22%, rgba(0, 217, 255, .24), transparent 28%),
+        radial-gradient(circle at 20% 80%, rgba(0, 110, 255, .22), transparent 32%),
+        linear-gradient(145deg, #01030a 0%, #050b18 48%, #000 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -4;
+      background-image:
+        linear-gradient(rgba(124,244,255,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(124,244,255,.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), transparent 88%);
+      pointer-events: none;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.55) 50%, rgba(0,0,0,.86) 100%),
+        var(--poster);
+      background-size: cover;
+      background-position: center;
+      filter: blur(6px) brightness(.42) saturate(1.25);
+      transform: scale(1.04);
+      pointer-events: none;
+    }
+
+    .glow {
+      position: fixed;
+      inset: auto auto 8% -120px;
+      width: 360px;
+      height: 360px;
+      z-index: -2;
+      border-radius: 999px;
+      background: rgba(0,217,255,.18);
+      filter: blur(55px);
+      pointer-events: none;
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .brand img {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid rgba(124,244,255,.35);
+      box-shadow: 0 0 22px rgba(0,217,255,.38), inset 0 0 12px rgba(255,255,255,.18);
+      background: #000;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: clamp(22px, 3vw, 36px);
+      letter-spacing: 2px;
+      line-height: 1;
+      text-transform: uppercase;
+      text-shadow: 0 0 20px rgba(0,217,255,.75);
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 5px;
+      color: var(--cyan-2);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .nav-btn {
+      min-width: 118px;
+      padding: 13px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #031018;
+      font-size: 13px;
+      font-weight: 1000;
+      letter-spacing: .8px;
+      text-align: center;
+      background: linear-gradient(135deg, #fff 0%, #7cf4ff 34%, #00d9ff 68%, #0059ff 100%);
+      box-shadow: 0 0 22px rgba(0,217,255,.32), inset 0 0 16px rgba(255,255,255,.28);
+      border: 1px solid rgba(255,255,255,.45);
+      transition: .25s ease;
+    }
+
+    .nav-btn.secondary {
+      color: #fff;
+      background: rgba(255,255,255,.06);
+      border-color: rgba(124,244,255,.28);
+      box-shadow: inset 0 0 14px rgba(255,255,255,.04);
+    }
+
+    .nav-btn:hover { transform: translateY(-3px); box-shadow: 0 0 30px rgba(0,217,255,.58); }
+
+    .hero {
+      min-height: calc(100vh - 110px);
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      align-items: center;
+      gap: 34px;
+      padding: 22px 0 34px;
+    }
+
+    .content {
+      position: relative;
+      padding: clamp(24px, 4vw, 44px);
+      border-radius: 34px;
+      background:
+        linear-gradient(135deg, rgba(0,217,255,.14), rgba(255,255,255,.035)),
+        var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 90px rgba(0,0,0,.58), inset 0 0 36px rgba(255,255,255,.045);
+      overflow: hidden;
+    }
+
+    .content::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 10%, rgba(255,255,255,.12), transparent 36%);
+      transform: translateX(-130%);
+      animation: shine 6s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shine {
+      0% { transform: translateX(-130%); }
+      45%, 100% { transform: translateX(130%); }
+    }
+
+    .badge {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 10px 15px;
+      margin-bottom: 18px;
+      border-radius: 999px;
+      color: #dffbff;
+      background: rgba(0,217,255,.12);
+      border: 1px solid rgba(124,244,255,.34);
+      font-size: 12px;
+      font-weight: 1000;
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
+    }
+
+    .badge::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 18px var(--cyan);
+    }
+
+    h1 {
+      font-size: clamp(44px, 7vw, 92px);
+      line-height: .88;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      text-shadow: 4px 4px 0 #000, 0 0 32px rgba(0,217,255,.55);
+    }
+
+    h1 span {
+      display: inline-block;
+      color: var(--cyan);
+      text-shadow: 3px 3px 0 #fff, 6px 6px 0 #000, 0 0 30px rgba(0,217,255,.95);
+    }
+
+    .lead {
+      max-width: 640px;
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.75;
+      text-shadow: 1px 1px 0 #000;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px;
+      margin-bottom: 22px;
+    }
+
+    .cta {
+      position: relative;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 18px;
+      border-radius: 18px;
+      text-decoration: none;
+      color: #041017;
+      font-size: 15px;
+      font-weight: 1000;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      text-align: center;
+      background: linear-gradient(135deg, #fff, #80f3ff 30%, #00d9ff 68%, #006eff);
+      border: 1px solid rgba(255,255,255,.42);
+      box-shadow: 0 9px 0 #00213a, 0 0 24px rgba(0,217,255,.35), inset 0 0 16px rgba(255,255,255,.28);
+      overflow: hidden;
+      transition: .22s ease;
+    }
+
+    .cta::after {
+      content: "";
+      position: absolute;
+      top: -35%;
+      left: -80px;
+      width: 44px;
+      height: 170%;
+      background: rgba(255,255,255,.74);
+      transform: skewX(-24deg);
+      transition: left .55s ease;
+    }
+
+    .cta:hover { transform: translateY(-5px); box-shadow: 0 12px 0 #00213a, 0 0 36px rgba(0,217,255,.62); }
+    .cta:hover::after { left: 125%; }
+
+    .cta.dark {
+      color: #fff;
+      background: linear-gradient(135deg, #08101b, #00355f 48%, #00d9ff 100%);
+      text-shadow: 2px 2px 0 #000;
+    }
+
+    .cta.full { grid-column: 1 / -1; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .stat {
+      padding: 14px 10px;
+      border-radius: 17px;
+      background: rgba(0,0,0,.46);
+      border: 1px solid rgba(124,244,255,.22);
+      text-align: center;
+    }
+
+    .stat b {
+      display: block;
+      color: var(--cyan-2);
+      font-size: 14px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .stat small { color: #d7f8ff; }
+
+    .visual {
+      position: relative;
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .orb {
+      position: absolute;
+      width: min(520px, 86vw);
+      height: min(520px, 86vw);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,217,255,.17), transparent 62%);
+      border: 1px solid rgba(124,244,255,.18);
+      box-shadow: 0 0 70px rgba(0,217,255,.18), inset 0 0 44px rgba(0,217,255,.08);
+      animation: pulse 3.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulse {
+      from { transform: scale(.94); opacity: .55; }
+      to { transform: scale(1.04); opacity: .95; }
+    }
+
+    .phone {
+      position: relative;
+      width: min(420px, 88vw);
+      aspect-ratio: 1023 / 1537;
+      border-radius: 42px;
+      padding: 13px;
+      background: linear-gradient(145deg, rgba(255,255,255,.25), rgba(0,217,255,.18), rgba(0,0,0,.84));
+      border: 1px solid rgba(124,244,255,.42);
+      box-shadow: 0 25px 80px rgba(0,0,0,.7), 0 0 45px rgba(0,217,255,.28);
+      transform: rotate(2deg);
+      animation: float 4.2s ease-in-out infinite alternate;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0) rotate(2deg); }
+      to { transform: translateY(-14px) rotate(-1deg); }
+    }
+
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 31px;
+      background-image: var(--poster);
+      background-size: cover;
+      background-position: center;
+      box-shadow: inset 0 0 42px rgba(0,0,0,.62);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .phone-screen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.55), transparent 42%);
+      pointer-events: none;
+    }
+
+    .floating-card {
+      position: absolute;
+      z-index: 4;
+      min-width: 190px;
+      padding: 13px 15px;
+      border-radius: 19px;
+      background: rgba(0,0,0,.76);
+      border: 1px solid rgba(124,244,255,.38);
+      box-shadow: 0 16px 40px rgba(0,0,0,.55), 0 0 24px rgba(0,217,255,.22);
+      backdrop-filter: blur(10px);
+    }
+
+    .floating-card b {
+      display: block;
+      color: var(--cyan-2);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      margin-bottom: 4px;
+    }
+
+    .floating-card span {
+      display: block;
+      font-size: 22px;
+      font-weight: 1000;
+      text-shadow: 2px 2px 0 #000;
+    }
+
+    .card-left { left: 0; top: 18%; }
+    .card-right { right: 0; bottom: 18%; }
+
+    .marquee {
+      margin: 0 auto 24px;
+      overflow: hidden;
+      border-radius: 18px;
+      background: rgba(0,0,0,.70);
+      border: 1px solid rgba(124,244,255,.24);
+      box-shadow: 0 0 22px rgba(0,217,255,.16);
+    }
+
+    .marquee span {
+      display: inline-block;
+      padding: 13px 0;
+      white-space: nowrap;
+      color: var(--cyan-2);
+      font-size: 13px;
+      font-weight: 1000;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 0 #000;
+      animation: marquee 23s linear infinite;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(100%); }
+      to { transform: translateX(-100%); }
+    }
+
+    @media (max-width: 980px) {
+      .nav { align-items: flex-start; }
+      .nav-actions { display: none; }
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .visual { min-height: 540px; order: -1; }
+      .phone { width: min(360px, 82vw); }
+      .card-left { left: 4%; top: 12%; }
+      .card-right { right: 4%; bottom: 14%; }
+    }
+
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 24px, 1180px); }
+      .brand img { width: 56px; height: 56px; }
+      .brand-text strong { font-size: 26px; }
+      .brand-text span { font-size: 10px; letter-spacing: 2px; }
+      .content { padding: 22px; border-radius: 26px; }
+      h1 { font-size: clamp(42px, 14vw, 60px); }
+      .lead { font-size: 14.5px; }
+      .cta-grid, .stats { grid-template-columns: 1fr; }
+      .cta.full { grid-column: auto; }
+      .visual { min-height: 465px; }
+      .phone { width: min(300px, 82vw); border-radius: 34px; padding: 10px; }
+      .phone-screen { border-radius: 25px; }
+      .floating-card { min-width: 148px; padding: 10px 12px; }
+      .floating-card span { font-size: 18px; }
+      .card-left { left: 0; top: 10%; }
+      .card-right { right: 0; bottom: 10%; }
+    }
+  </style>
+</head>
+
+<body>
+  <span class="glow"></span>
+
+  <header class="wrap nav">
+    <a class="brand" href="#">
+      <img src="background.png" alt="Logo BLACKTOGEL" />
+      <div class="brand-text">
+        <strong>BLACKTOGEL</strong>
+        <span>Terbukti • Terpercaya • Tergacor</span>
+      </div>
+    </a>
+
+    <div class="nav-actions">
+      <a class="nav-btn secondary" href="https://tap.bio/@BLACKTOGEL.com">Link Alternatif</a>
+      <a class="nav-btn" href="https://blacktogelhq305.com/register">Daftar</a>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <section class="content">
+      <div class="badge">Situs Gacor 2026 • Akses Cepat</div>
+
+      <h1>
+        Link<br />
+        Terbaik<br />
+        <span>Terbaru</span>
+      </h1>
+
+      <p class="lead">
+        BLACKTOGEL hadir dengan tampilan modern, rapi, dan mudah digunakan.
+        Semua tombol utama dibuat jelas agar pengunjung cepat menuju login, daftar,
+        bukti pembayaran, RTP gacor, dan link alternatif.
+      </p>
+
+      <div class="cta-grid">
+        <a class="cta" href="http://blacktogelhq305.com">LOGIN</a>
+        <a class="cta dark" href="https://blacktogelhq305.com/register">DAFTAR</a>
+        <a class="cta dark" href="https://blacktglmid.tohsgaming.com/buktipembayaran">BUKTI PEMBAYARAN</a>
+        <a class="cta" href="https://blacktglmid.tohsgaming.com/">RTP GACOR</a>
+        <a class="cta full dark" href="https://tap.bio/@BLACKTOGEL.com">LINK ALTERNATIF</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>Minimal Depo</b><small>Mulai 10 Ribu</small></div>
+        <div class="stat"><b>Mobile Ready</b><small>Nyaman di HP</small></div>
+        <div class="stat"><b>Fast Access</b><small>Ringan Dibuka</small></div>
+      </div>
+    </section>
+
+    <section class="visual" aria-label="Visual promosi BLACKTOGEL">
+      <div class="orb"></div>
+      <div class="floating-card card-left">
+        <b>Promo Aktif</b>
+        <span>2026</span>
+      </div>
+      <div class="phone">
+        <div class="phone-screen"></div>
+      </div>
+      <div class="floating-card card-right">
+        <b>Akses VIP</b>
+        <span>Daftar Cepat</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap marquee">
+    <span>
+      &nbsp;&nbsp;>> BLACKTOGEL SITUS GACOR 2026 >> LINK TERBAIK & TERBARU >> TERBUKTI TERPERCAYA TERGACOR >> MINIMAL DEPO 10 RIBU >> AKSES CEPAT RESPONSIVE MOBILE >>
+    </span>
+  </div>
+</body>
+</html>
